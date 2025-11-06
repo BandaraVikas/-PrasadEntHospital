@@ -1,0 +1,6 @@
+@PrasadEntHospital_HostAddress = http://localhost:5018
+
+GET {{PrasadEntHospital_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
